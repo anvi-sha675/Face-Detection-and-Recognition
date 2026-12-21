@@ -1,0 +1,58 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated face recognition data
+data/dataset/
+data/embeddings.pkl
+
+# Generated model files
+models/*.pkl
+models/*.pickle
+models/*.joblib
+
+# Python IDE
+.vscode/
+.idea/
+
+# Generated uploads and outputs
+static/uploads/*
+!static/uploads/.gitkeep
+
+static/outputs/*
+!static/outputs/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build files
+build/
+dist/
+*.egg-info/

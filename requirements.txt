@@ -1,0 +1,12 @@
+# Face Detection & Recognition Module – Requirements
+# Python 3.8 – 3.11 recommended
+# Install: pip install -r requirements.txt
+
+# Core computer vision – must be contrib build for cv2.face (LBPH)
+opencv-contrib-python==4.13.0.0
+
+# Web framework
+flask==3.1.1
+
+# Numerical computing (used internally by OpenCV bindings)
+numpy==2.2.5
